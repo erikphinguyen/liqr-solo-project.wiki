@@ -1,4 +1,5 @@
 `store = {
+
     session: {},
     userAlbums: {
         albumId: {
