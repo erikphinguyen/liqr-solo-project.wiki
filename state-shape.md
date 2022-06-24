@@ -1,5 +1,6 @@
-`store = {
-
+ 
+`
+store = {
     session: {},
     userAlbums: {
         albumId: {
@@ -22,4 +23,5 @@
             optionalOrderedList: []
         },
     allImages: [array of images for the splash page potentially, or all images for a specific album]
-}`
+}
+`
